@@ -1,0 +1,4 @@
+SKU,Category,Item_Name,Unit_Cost_USD,Opening,Purchased,Sold,Expected_Stock,Physical_Count,Unit_Variance,Financial_Impact_USD,Audit_Status
+LAP-102,Laptops,ThinkPad X1 Carbon,1200.00,30,15,34,11,10,-1,-1200.00,Flagged: Missing Units / Shrinkage
+ACC-303,Accessories,Thunderbolt 4 Dock,190.00,45,30,58,17,16,-1,-190.00,Flagged: Missing Units / Shrinkage
+ACC-301,Accessories,USB-C 100W Charger,35.00,150,100,195,55,57,2,70.00,Flagged: Unlogged Return / Surplus
